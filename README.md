@@ -38,7 +38,7 @@ Readiness is an internal **Stakeout Readiness Score**, not a claim about Google 
 - Supabase Postgres, Auth, Row Level Security, and RPC-based leases
 - DuoPlus OpenAPI (`POST` + JSON + `DuoPlus-API-Key`)
 
-See [Architecture](docs/architecture.md) for the data and dispatch model and [Deployment](docs/deployment.md) for the complete production setup.
+See [Architecture](docs/architecture.md) for the data and dispatch model, [Four-phase engagement](docs/four-phase-engagement.md) for the engagement program steps and bundled templates, and [Deployment](docs/deployment.md) for the complete production setup.
 
 ## Local setup
 
